@@ -140,15 +140,20 @@
 		"test": "node ./out/test/runTest.js"
 	},
 	"devDependencies": {
-		"@types/glob": "^7.1.1",
-		"@types/mocha": "^5.2.7",
-		"@types/node": "^12.12.34",
+		"@types/mocha": "^10.0.10",
+		"@types/node": "^20.19.0",
 		"@types/vscode": "^1.43.0",
 		"@vscode/test-electron": "^2.4.1",
-		"glob": "^7.1.5",
+		"glob": "^15.0.5",
 		"minimist": "^1.2.6",
-		"mocha": "12.0.0-beta-9",
+		"mocha": "^12.0.3",
 		"tslint": "^5.20.0",
 		"typescript": "^5.9.3"
+	},
+	"overrides": {
+		"glob": "$glob",
+		"mocha": {
+			"minimatch": "^11.0.8"
+		}
 	}
 }
